@@ -1,1 +1,0 @@
-# Camscanner-pro
